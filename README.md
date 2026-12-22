@@ -23,10 +23,12 @@ The house_price_prediction.ipynb notebook includes:
 - Evaluation metrics to assess model performance.
 - Saving the trained model using pickle.
 
-## 📦 Dependencies
+## Dependencies
 
-- Python 
-- pandas
-- numpy
-- scikit-learn
-- streamlit
+Install the project packages with `python -m pip install -r requirements.txt`.
+
+## Reproducibility note
+The current repository snapshot does not contain the expected `dataset/USA_Housing.csv`, `model.pkl`, or `scaler.pkl`. Run the notebook with the source CSV to generate both artifacts before starting the app. The app reports a clear setup error when artifacts are absent. Outlier filtering currently occurs before the train/test split and should be revisited to avoid preprocessing leakage.
+
+## Author
+Janisha S · [GitHub](https://github.com/Janisha2005) · [LinkedIn](https://www.linkedin.com/in/s-janisha) · [Portfolio](https://janisha2005.github.io/Janisha-S-Portfolio/)
