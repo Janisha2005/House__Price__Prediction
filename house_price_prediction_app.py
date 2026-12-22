@@ -30,7 +30,7 @@ st.title("🏠 House Price Predictor")
 
 st.markdown("Enter the details below to predict the price of a house.")
 
-income = st.number_input("Avg. Area Income (₹)", min_value=0.0, value=80000.0, step=100.0, key="income")
+income = st.number_input("Avg. Area Income ($)", min_value=0.0, value=80000.0, step=100.0, key="income")
 house_age = st.number_input("Avg. Area House Age (years)", min_value=0.0, value=4.0, step=1.0, key="house_age")
 rooms = st.number_input("Avg. Area Number of Rooms", min_value=0.0, value=6.0, step=1.0, key="rooms")
 bedrooms = st.number_input("Avg. Area Number of Bedrooms", min_value=0.0, step=1.0, value=3.0, key="bedrooms")
@@ -54,4 +54,4 @@ if st.button("Predict Price", key="predict_btn"):
     if not np.isfinite(prediction):
         st.error('The model returned a non-finite estimate. Check the model and input values.')
         st.stop()
-    st.success(f"🏷️ Predicted Price: **₹{prediction:,.2f}**")
+    st.success(f"🏷️ Predicted Price: **${prediction:,.2f}**")
